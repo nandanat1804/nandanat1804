@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi 👋 I'm Nandana T  
 
-<!--
-**nandanat1804/nandanat1804** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Data Science (3rd Year)  
+📊 Aspiring Data Scientist  
+🐍 Python | Pandas | NumPy | SQL | Machine Learning  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔹 About Me
+I am a Data Science undergraduate passionate about data analysis, machine learning, and problem solving.  
+Currently building real-world projects and strengthening my skills .
+
+---
+
+## 🔹 Skills
+- Programming: Python  
+- Data Analysis: Pandas, NumPy  
+- Data Visualization: Matplotlib, Seaborn  
+- Machine Learning: Scikit-learn  
+- Database: SQL  
+
+---
+
+## 🔹 Projects
+- 📈 Student Performance Analysis  
+- 🏠 House Price Prediction  
+- 📊 Sales Data Analysis  
+
+_(Projects will be added regularly)_
+
+---
+
+## 🔹 Tools
+- Jupyter Notebook  
+- Git & GitHub  
+- VS Code  
+
+---
+
+## 🔹 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/nandana-t
+- Email: nandana1804@gmail.com
+
