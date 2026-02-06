@@ -8,7 +8,8 @@
 
 ## 🔹 About Me
 I am a Data Science undergraduate passionate about data analysis, machine learning, and problem solving.  
-Currently building real-world projects and strengthening my skills .
+I enjoy working on real-world projects, collaborating in teams, and building
+solutions using Python, data analysis, and machine learning. 
 
 ---
 
